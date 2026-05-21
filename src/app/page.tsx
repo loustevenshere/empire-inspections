@@ -1,28 +1,7 @@
 // src/app/page.tsx
 import Link from "next/link";
 import Image from "next/image";
-import { ClipboardCheck, ListChecks, Zap, Star } from "lucide-react";
-
-const testimonials = [
-  {
-    quote:
-      "We've used Empire on a dozen jobs across Philly and Montgomery County. They're always on time, the reports are clean, and they upload to the municipality same day. Makes our closeouts a lot smoother.",
-    author: "Tony Ferraro",
-    role: "Owner, Ferraro Electric — Philadelphia, PA",
-  },
-  {
-    quote:
-      "Had a rough-in inspection on a commercial build in Cheltenham that another agency kept pushing back. Empire got us scheduled next day. Inspector knew the NEC cold — no surprises.",
-    author: "Brendan Walsh",
-    role: "Project Superintendent, Walsh Construction Group",
-  },
-  {
-    quote:
-      "The punch-list they gave us after a failed rough-in was the most useful inspection document I've seen. Itemized by priority, referenced to code. My guys knocked it out in half a day.",
-    author: "Luis Medina",
-    role: "Master Electrician, LM Electric LLC — Norristown, PA",
-  },
-];
+import { ClipboardCheck, ListChecks, Zap } from "lucide-react";
 
 const serviceArea = [
   "Philadelphia",
@@ -103,29 +82,6 @@ export default function Home() {
             </div>
           </div>
         ))}
-      </section>
-
-      {/* Testimonials */}
-      <section className="bg-secondary/20 py-12">
-        <div className="mx-auto max-w-5xl px-6">
-          <h2 className="text-2xl font-bold mb-8 text-center">What Contractors Say</h2>
-          <div className="grid gap-6 sm:grid-cols-3">
-            {testimonials.map((t) => (
-              <div key={t.author} className="rounded-xl border bg-background p-6 shadow-sm flex flex-col gap-3">
-                <div className="flex gap-0.5">
-                  {Array.from({ length: 5 }).map((_, i) => (
-                    <Star key={i} size={16} className="fill-yellow-400 text-yellow-400" />
-                  ))}
-                </div>
-                <p className="text-sm text-muted-foreground leading-relaxed">&ldquo;{t.quote}&rdquo;</p>
-                <div className="mt-auto">
-                  <p className="text-sm font-semibold">{t.author}</p>
-                  <p className="text-xs text-muted-foreground">{t.role}</p>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
       </section>
 
       {/* Services */}
